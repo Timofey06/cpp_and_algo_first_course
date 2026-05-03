@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "smart_pointer_test", "smart_pointer_test\smart_pointer_test.vcxproj", "{364333B8-EA0F-4659-87E9-6340504A5DBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Debug|x64.ActiveCfg = Debug|x64
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Debug|x64.Build.0 = Debug|x64
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Debug|x86.ActiveCfg = Debug|Win32
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Debug|x86.Build.0 = Debug|Win32
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Release|x64.ActiveCfg = Release|x64
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Release|x64.Build.0 = Release|x64
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Release|x86.ActiveCfg = Release|Win32
+		{364333B8-EA0F-4659-87E9-6340504A5DBF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D02A15D-BA12-4E37-A90F-BDF412DCE30B}
+	EndGlobalSection
+EndGlobal

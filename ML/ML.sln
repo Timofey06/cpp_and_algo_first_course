@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ML", "ML\ML.csproj", "{121AAA29-9A39-4017-8255-E60D009EA52C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinearReg", "LinearReg\LinearReg.csproj", "{D53F2743-90DF-491B-AAB6-1989FB07888C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{121AAA29-9A39-4017-8255-E60D009EA52C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{121AAA29-9A39-4017-8255-E60D009EA52C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{121AAA29-9A39-4017-8255-E60D009EA52C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{121AAA29-9A39-4017-8255-E60D009EA52C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D53F2743-90DF-491B-AAB6-1989FB07888C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D53F2743-90DF-491B-AAB6-1989FB07888C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D53F2743-90DF-491B-AAB6-1989FB07888C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D53F2743-90DF-491B-AAB6-1989FB07888C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A41E9497-DDB3-4A51-AC2F-77A89FF44F72}
+	EndGlobalSection
+EndGlobal
